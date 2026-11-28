@@ -12,25 +12,32 @@ building better tools that make everyday work simpler and faster for the people 
 
 ## 🚀 Projects
 
-### 🛠️ Productivity Tools
+#### 🛠️ PRODUCTIVITY TOOLS
 
-- 🎩 **[Mastering Lounge](https://github.com/anishimori123/Mastering-Lounge)** – *The Gentleman's Room for your music.* A free Chrome/Edge extension that puts a mastering-grade insert chain on YouTube, built to **respect the original master** while giving every track a room to breathe *(v0.7 · free)*
-  - 🏛️ **Four listening rooms** – Studio, Club, Hall and Car, each with its own tonal color, glue compression and pre-delayed reverb, blended in with a dry/wet **Mix** knob
-  - 🎚️ **Console-style toolkit** – 4-band EQ (Bass, Warmth, Presence, Air), a parallel "New York" **Punch** compressor with Pro Tools-style threshold, ratio, attack and release, plus a live before/after spectrum analyzer
-  - 🔊 **Woofer sound without a woofer** – psychoacoustic bass harmonics (the MaxxBass trick) let phones, laptops and car doors "play" lows they physically can't, with sub-40 Hz cleanup, mono bass and a 3-band compressor
-  - 🚗 **Car check** – the producer's "drive around the block" test without leaving the chair: cabin bass build-up, door-speaker color and optional road noise
-  - ⚖️ **Honest A/B** – Loudness Match keeps the level identical on and off, so you judge the sound, not "louder = better"; **Respect the Master** backs off automatically on already-loud, dense masters
-  - 🛡️ **Safe to the last sample** – a true-peak **Pro Limiter** with a -1 dBTP ceiling catches inter-sample peaks, with IN/OUT meters, LUFS and PLR readouts
-- 📬 **[AtsuMail](https://github.com/anishimori123/AtsuMail)** – a fast, dark-mode Gmail reader built for reading long newsletters on the go, with a retro Windows Explorer look *(v0.11 · [try it](https://anishimori123.github.io/AtsuMail/) · in progress)*
-  - ⛶ **Full view at a glance** – press `F` (or double-tap on a phone) and the email, sheet or video fills the whole screen, on a phone or a PC monitor, with every bar hidden, even in landscape
-  - 📊 **Google Sheets view** – browse spreadsheets right next to your email, with the sheet's own colors, bold text, merged cells and working links
-  - ▶️ **YouTube watch list** – save YouTube videos and links from any device and play them right inside the app; the list syncs between phone and PC through a Google Sheet
-  - 📖 **Distraction-free reading** – reading mode strips cluttered newsletter layouts into one clean column, with adjustable text size
-  - 🔊 **Listen to your inbox** – built-in voice player reads emails aloud in English and Japanese (Soft / Radio DJ / News styles), highlighting each sentence in light blue as it goes; tap any sentence to jump there
-  - 💻📱 **One app for PC and phone** – installable on Windows and phone home screens, with swipe gestures, resizable panes and keyboard shortcuts
-  - 🔒 **Private by design** – runs entirely in the browser with no server; email and sheets are read-only, and the app can only touch the one file it creates
+### 🎩 [Mastering Lounge](https://github.com/anishimori123/Mastering-Lounge)
 
-### 🎵 Music & Audio
+*The Gentleman's Room for your music.* A free Chrome/Edge extension that puts a mastering-grade insert chain on YouTube, built to **respect the original master** while giving every track a room to breathe *(v0.7 · free)*
+
+- 🏛️ **Four listening rooms** – Studio, Club, Hall and Car, each with its own tonal color, glue compression and pre-delayed reverb, blended in with a dry/wet **Mix** knob
+- 🎚️ **Console-style toolkit** – 4-band EQ (Bass, Warmth, Presence, Air), a parallel "New York" **Punch** compressor with Pro Tools-style threshold, ratio, attack and release, plus a live before/after spectrum analyzer
+- 🔊 **Woofer sound without a woofer** – psychoacoustic bass harmonics (the MaxxBass trick) let phones, laptops and car doors "play" lows they physically can't, with sub-40 Hz cleanup, mono bass and a 3-band compressor
+- 🚗 **Car check** – the producer's "drive around the block" test without leaving the chair: cabin bass build-up, door-speaker color and optional road noise
+- ⚖️ **Honest A/B** – Loudness Match keeps the level identical on and off, so you judge the sound, not "louder = better"; **Respect the Master** backs off automatically on already-loud, dense masters
+- 🛡️ **Safe to the last sample** – a true-peak **Pro Limiter** with a -1 dBTP ceiling catches inter-sample peaks, with IN/OUT meters, LUFS and PLR readouts
+
+### 📬 [AtsuMail](https://github.com/anishimori123/AtsuMail)
+
+A fast, dark-mode Gmail reader built for reading long newsletters on the go, with a retro Windows Explorer look *(v0.11 · [try it](https://anishimori123.github.io/AtsuMail/) · in progress)*
+
+- ⛶ **Full view at a glance** – press `F` (or double-tap on a phone) and the email, sheet or video fills the whole screen, on a phone or a PC monitor, with every bar hidden, even in landscape
+- 📊 **Google Sheets view** – browse spreadsheets right next to your email, with the sheet's own colors, bold text, merged cells and working links
+- ▶️ **YouTube watch list** – save YouTube videos and links from any device and play them right inside the app; the list syncs between phone and PC through a Google Sheet
+- 📖 **Distraction-free reading** – reading mode strips cluttered newsletter layouts into one clean column, with adjustable text size
+- 🔊 **Listen to your inbox** – built-in voice player reads emails aloud in English and Japanese (Soft / Radio DJ / News styles), highlighting each sentence in light blue as it goes; tap any sentence to jump there
+- 💻📱 **One app for PC and phone** – installable on Windows and phone home screens, with swipe gestures, resizable panes and keyboard shortcuts
+- 🔒 **Private by design** – runs entirely in the browser with no server; email and sheets are read-only, and the app can only touch the one file it creates
+
+#### 🎵 MUSIC & AUDIO
 
 - 🎧 **[Mind Rhythm Sampler](https://github.com/anishimori123/Mind-Rhythm)** – a voice-first music production idea for producers who have a rhythm in mind but can't play keys: hum or beatbox, and it turns into drums, bass, and melody *(concept & roadmap)*
 - 📻 **Radio Text** – paste in a Japanese email newsletter and it reads it aloud like a radio DJ, so I can catch up on my reading during the morning commute *(in progress · private)*
