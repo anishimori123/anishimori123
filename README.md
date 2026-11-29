@@ -18,7 +18,7 @@ building better tools that make everyday work simpler and faster for the people 
 
 🌐 **Website & download:** https://anishimori123.github.io/Mastering-Lounge/
 
-*The Gentleman's Room for your music.* A free Chrome/Edge extension that puts a mastering-grade insert chain on YouTube, built to **respect the original master** while giving every track a room to breathe *(v0.7 · free)*
+*The Gentleman's Studio for your music.* A free Chrome/Edge extension that puts a mastering-grade insert chain on YouTube, built to **respect the original master** while giving every track a room to breathe *(v0.7 · free)*
 
 - 🏛️ **Four listening rooms** – Studio, Club, Hall and Car, each with its own tonal color, glue compression and pre-delayed reverb, blended in with a dry/wet **Mix** knob
 - 🎚️ **Console-style toolkit** – 4-band EQ (Bass, Warmth, Presence, Air), a parallel "New York" **Punch** compressor with Pro Tools-style threshold, ratio, attack and release, plus a live before/after spectrum analyzer
